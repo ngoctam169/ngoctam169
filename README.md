@@ -1,6 +1,6 @@
-# Nguyễn Ngọc Tâm (Ngọc Tâm) — Full-stack Developer
+# Nguyễn Ngọc Tâm (Ngọc Tâm) — Full-Stack PHP / Laravel Developer
 
-Chào bạn, mình là **Nguyễn Ngọc Tâm** (*Ngọc Tâm / Ngọc Tâm Dev*), **Full-stack Developer** làm việc tại **South Telecom** (TP. Hồ Chí Minh) từ tháng 07/2022.
+Chào bạn, mình là **Nguyễn Ngọc Tâm** (*Nguyen Ngoc Tam / Ngọc Tâm Dev*), **Full-Stack PHP & Laravel Developer** (Fullstack Software Engineer) làm việc tại **South Telecom** — **Ho Chi Minh City, Vietnam** (TP. Hồ Chí Minh) từ tháng 07/2022.
 
 - 🌐 **Portfolio & CV Chính Thức:** [https://ngoctam169.github.io/](https://ngoctam169.github.io/)
 - 📄 **Hồ sơ chi tiết (About Nguyễn Ngọc Tâm):** [https://ngoctam169.github.io/about/](https://ngoctam169.github.io/about/)
